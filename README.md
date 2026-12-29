@@ -2,6 +2,9 @@
 
 지정한 시각에 Windows PC를 종료하는 작은 프로그램입니다.
 
+## 다운로드
+[Releases](https://github.com/MaraTangSu/shutdown_timer_AI/releases/latest)에서 zip을 받아 압축을 풀고 `ShutdownTimer.exe`를 실행하세요. 설치는 필요 없습니다.
+
 ## 기능
 - 시·분 숫자를 위/아래로 드래그하거나 휠을 굴려 종료 시각 지정 (분은 10분 단위)
 - [6시에 퇴근] 버튼으로 18:00 종료 예약
